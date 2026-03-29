@@ -1,0 +1,25 @@
+{
+  "name": "nano-agent-bench",
+  "version": "0.1.0",
+  "description": "Small, honest benchmark harness for comparing agent workflow patterns.",
+  "type": "module",
+  "scripts": {
+    "benchmark": "tsx src/cli.ts",
+    "build": "tsc -p tsconfig.json",
+    "lint": "eslint . --ext .ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@eslint/js": "^9.24.0",
+    "@types/node": "^22.14.1",
+    "eslint": "^9.24.0",
+    "globals": "^16.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.29.0",
+    "vitest": "^3.1.1"
+  }
+}
+

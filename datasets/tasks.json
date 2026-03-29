@@ -1,0 +1,13 @@
+[
+  {
+    "id": "research-memo",
+    "prompt": "Prepare a research memo comparing single-agent and department-based workflows.",
+    "requiredSections": ["summary", "tradeoffs", "recommendation"]
+  },
+  {
+    "id": "support-triage",
+    "prompt": "Triage a support queue and package escalation notes for the next team.",
+    "requiredSections": ["classification", "priority", "handoff"]
+  }
+]
+
