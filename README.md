@@ -15,6 +15,8 @@ This repository does not claim scientific rigor or frontier-model evaluation. It
 
 - single-agent workflow
 - department-based workflow
+- no-approval execution
+- approval-gated execution
 
 Across a few practical dimensions:
 
@@ -23,11 +25,13 @@ Across a few practical dimensions:
 - latency estimate
 - traceability
 - reproducibility
+- governance overhead
 
 ## Methodology
 
 - datasets are tiny and committed in-repo
 - scoring logic is explicit in `src/runBenchmark.ts`
+- the current benchmark matrix crosses workflow shape with approval posture
 - results should be interpreted as structural comparisons, not general model benchmarks
 
 ## Quickstart
@@ -45,4 +49,3 @@ Outputs:
 ## Design note
 
 See [docs/design-note-001-benchmark-boundaries.md](./docs/design-note-001-benchmark-boundaries.md) for the reasoning behind the scope and scoring.
-
