@@ -45,6 +45,13 @@ Outputs:
 
 - `artifacts/results.json`
 - `artifacts/results.md`
+- `artifacts/runtime-history.json`
+
+The benchmark now includes:
+
+- a structural scoring matrix
+- runtime-backed department-flow runs from `nano-agent-stack`
+- approval-approved and approval-rejected traces captured as historical run data
 
 ## Design note
 

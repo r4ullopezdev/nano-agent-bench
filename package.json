@@ -11,6 +11,11 @@
     "typecheck": "tsc --noEmit"
   },
   "license": "Apache-2.0",
+  "dependencies": {
+    "nano-agent-observability": "file:../nano-agent-observability",
+    "nano-agent-skills": "file:../nano-agent-skills",
+    "nano-agent-stack": "file:../nano-agent-stack"
+  },
   "devDependencies": {
     "@eslint/js": "^9.24.0",
     "@types/node": "^22.14.1",
@@ -22,4 +27,3 @@
     "vitest": "^3.1.1"
   }
 }
-
